@@ -6,20 +6,18 @@ Fecha de entrega: 12/06/26
 Realizar la optimización de un código mediante **Estructuras,punteros y funciones**.
 ***
 ## Explicación de funciones creadas
-#### int cargar_fichas(void); <br>
-    Carga los articulos(sus descripciones, cantidades y a que sucursual) y devuelve la cantidad de artículos.
-#### int articulo_repetido(char B[90]);
-    Esta funcion esta dentro de cargar_fichas(). Compara la cadena de descripción del artículo ingresada con todas las previas para saber si esta repetida o no. Devuelve un booleano(true=1 || false=0).
+### int cargar_fichas(void); <br>
+- Carga los articulos(sus descripciones, cantidades y a que sucursual) y devuelve la cantidad de artículos.
+### int articulo_repetido(char B[90]);
+- Esta funcion esta dentro de cargar_fichas(). Compara la cadena de descripción del artículo ingresada con todas las previas para saber si esta repetida o no. Devuelve un booleano(true=1 || false=0).
 ### int cadenas_iguales(char *A, char *B);
-    Esta funcion esa dentro de articulo_repetido(). Compara dos cadenas y devuelve un booleano.
-#### void copiar_cadenas(char *A,char *B);
-    Copia una cadena hacia otra al igual que strcpy().
-#### void imprimir_listado(int n);
-    Imprime la lista de articulos, sus descripciones,cantidades de cada y de todas las sucursales.
-#### void ordenamiento(int n);
-    Mediante el ordenamiento burbuja, ordena la lista de mayor a menor según la cantidad de articulos totales en todas las sucursales.
-
-
+- Esta funcion esa dentro de articulo_repetido(). Compara dos cadenas y devuelve un booleano.
+### void copiar_cadenas(char *A,char *B);
+- Copia una cadena hacia otra al igual que strcpy().
+### void imprimir_listado(int n);
+- Imprime la lista de articulos, sus descripciones,cantidades de cada y de todas las sucursales.
+### void ordenamiento(int n);
+- Mediante el ordenamiento burbuja, ordena la lista de mayor a menor según la cantidad de articulos totales en todas las sucursales.
 ***
 ### Conclusiones/Aclaraciones
 - Utilice un **único puntero global**, ya que se me hacía mas cómodo y resetearlo cada vez que una función lo usaba. Si bien se podia utilizar punteros locales, hay dos funciones que si o si utilizan el mismo puntero, que es para saber el index de un artículo, si este esta repetido. Pero me trabé tratando de hacerlo mediante este método, asi que por eso, use un solo puntero global.
